@@ -1,0 +1,6 @@
+/* basic admin styles for dispatch UI */
+body { font-family: system-ui, Arial, sans-serif; }
+.sidebar { width: 200px; float:left; }
+.content { margin-left:220px; padding:20px; }
+.order-item { padding:8px; border-bottom:1px solid #eee; }
+.btn { display:inline-block; padding:6px 10px; background:#2563eb; color:#fff; border-radius:4px; text-decoration:none }
